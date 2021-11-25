@@ -1,6 +1,6 @@
 ### 1. Development methodologies
 + [Kanban](https://github.com/OliRivDev/Marvel-chars/wiki/Kanban)
-+ [Kanban](https://github.com/OliRivDev/Marvel-chars/wiki/Kanban)
++ [Scrumban](https://github.com/OliRivDev/Marvel-chars/wiki/Scrumban)
 + [Kanban](https://github.com/OliRivDev/Marvel-chars/wiki/Kanban)
 
 ### 2. Design patterns
