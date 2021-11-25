@@ -4,6 +4,6 @@
 + [Kanban](https://github.com/OliRivDev/Marvel-chars/wiki/Kanban)
 
 ### 2. Design patterns
-+ [MVVM](https://github.com/OliRivDev/Marvel-chars/wiki/Kanban)
++ [MVVM](https://github.com/OliRivDev/Marvel-chars/wiki/MVVM-(Model-View-View-Model))
 + [MVP](https://github.com/OliRivDev/Marvel-chars/wiki/Kanban)
 + [Kanban](https://github.com/OliRivDev/Marvel-chars/wiki/Kanban)
