@@ -1,6 +1,6 @@
 It is an Agile methodology that combines Scrum and Kanban. It is more flexible in the implementation and can be used for large projects. 
 
-Benefits: 
+### Benefits: 
 
 Time savings compared to Scrum. No need for estimations or planned sprints. The planning in Scrumban is based on demand and occurs only when the planning trigger goes off. The planning trigger is associated with the number of tasks left in the "To Do" section of the board - when it goes down to a certain number, the planning event is held. (On-demand planning) 
 
@@ -8,7 +8,7 @@ Visual aid helps to identify bottle necks in the process of development.
 
 Team empowerment. In Scrumban tasks are not assigned to the team members by the team leader or project manager. Each team member chooses which task from the To Do section they are going to complete next. This guarantees a smooth process flow, where all the team members are equally busy at all times. (Pull system) It is important to use order and prioritization early in the planning event for pulls to have some constraints. 
 
-Other features: 
+### Other features: 
 
 Team roles are less relevant. 
 
@@ -18,7 +18,7 @@ Feature freeze is used in Scrumban when the project deadline is approaching. It 
 
 Triage usually happens right after feature freeze. With an approaching project deadline, the project manager decides which of the in-development features will be completed and which will stay unfinished. This guarantees that the team can focus on finishing important features before the project deadline and forget the less important ones. 
 
-The board: 
+### The board: 
 
 The basic Scrumban board is composed out of three columns: To Do, Doing and Done. After the planning meeting, the tasks are added to the To Do column, when a team member is ready to work on a task, he/she moves it to the Doing column and when he/she completes it, he/she moves it to the Done column. The Scrumban board visually represents the progress of the team. The task board columns are adapted and expanded based on the team's work progress. The most common add-ons include priority columns in the To Do section and columns like Design, Manufacturing, Testing in the Doing section. 
 
