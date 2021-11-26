@@ -3,17 +3,17 @@
 Code as simple and clear as possible. 
 Following this principle our system will improve its performance, be simpler to maintain and easier for the other members of our team to understand the logic behind our code. 
 
-## To achieve this, we must: 
+## To achieve this, we must be aware of: 
 
-* Lines of code 
+### Lines of code
 
 Keep our methods small. Should not be more than 40-50 lines of code 
 
-* Method complexity 
+### Method complexity
 
 Divide complex or lengthy code into multiple methods so each one of these will solve a single problem 
 
-* identify that the principle is not being followed 
+### How the problem is being solved
 
 If there are too many conditions in a method, most probably the code can be improved 
 
