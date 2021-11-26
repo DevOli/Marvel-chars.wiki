@@ -4,13 +4,13 @@ Kanban (看板) is a Japanese Word that means signboard or billboard; initially 
 # Kanban Principles
 David J. Anderson (pioneer in Lean/Kanban) has formulated the Kanban method as an approach to incremental, evolutionary process and systems change for knowledge work organizations. It is focused on getting things done, and its fundamentals can be broken down into two types of principles and six practices.
 ## Change Management Principles
-1. Start With What You Do Now.
-1. Agree to Pursue Incremental, Evolutionary Change.
-1. Encourage Acts of Leadership at All Levels.
+1.	Start With What You Do Now.
+2.	Agree to Pursue Incremental, Evolutionary Change.
+3.	Encourage Acts of Leadership at All Levels.
 ## Service Delivery Principles
-1. Focus on Customer’s Needs and Expectations.
-1. Manage the Work.
-1. Regularly Review the Network of Services.
+1.	Focus on Customer’s Needs and Expectations.
+2.	Manage the Work.
+3.	Regularly Review the Network of Services.
 # Kanban Practices
 ## 1.	Visualize the Workflow
 To visualize your process with a Kanban system, you will need a board with cards and columns. Each column on the board represents a step in your workflow. Each Kanban card represents a work item. The Kanban board itself represents the actual state of your workflow with all its risks and specifications.
@@ -43,7 +43,9 @@ The way to achieve continuous improvement and sustainable change within an organ
 * WIP Limits: Setting limits on the WIP is a strategy to avoid overworking and context switching while focusing on the important things.
 * Cadences: There are 7 Kanban Cadences – the cyclical meetings that drive evolutionary change and “fit for purpose” service delivery: Risk Review (monthly), Strategy Review (quarterly), Service Delivery Review (weekly), Operations Review (monthly), Standup Meetings (daily), Replenishment Meeting (weekly) and Delivery Planning Meeting (per delivery cadence).
 # Kanban Board
- 
+ ![Kanban-board](https://i.ibb.co/4tMgVTb/kanban-board.png)
+
+Figure 1. Kanban Board example.
 ## How to Use a Kanban Board
 When building your Kanban board, begin with a simple structure, gradually enhance your board and transform it into a workflow management system following these six steps:
 ### 1.	Spot Workflow Bottlenecks on the Kanban Board
@@ -58,6 +60,9 @@ The Kanban board allows you to visualize problems that prevent your team from co
 Automating work operations is a great way to build a mature workflow management system. Often teams have to deal with recurring tasks, quickly notify their colleagues about emergent changes, set reminders about deadlines, and smoothly handoff work between one another. All of these can take up a lot of time, create waste and chaos in the system when you handle them manually. 
 ### 6.	Collect Key Workflow Metrics and Improve
 Contemporary digital Kanban boards can automatically gather information about your tasks' cycle time, lead time, and other key performance indicators. This will help you make data-driven decisions about any changes to your process and save you plenty of time otherwise wasted on collecting metrics by hand.
+![Kanban-Metrics](https://i.ibb.co/6RLZ5Cv/kanban-metrics.png)
+
+Figure 2. Kanban Metrics Charts Examples.
 
 https://kanbanize.com/kanban-resources/getting-started
 
