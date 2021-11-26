@@ -14,4 +14,4 @@
 + [DRY](https://github.com/OliRivDev/Marvel-chars/wiki/DRY-—-Don’t-Repeat-Yourself)
 + [MVP](https://github.com/OliRivDev/Marvel-chars/wiki/Kanban)
 + [Kanban](https://github.com/OliRivDev/Marvel-chars/wiki/Kanban)
-+ [Modular Architecture](https://github.com/OliRivDev/Marvel-chars/wiki/Modular-Architecture)
++ [KISS](https://github.com/OliRivDev/Marvel-chars/wiki/KISS-Software-Design-Principle)
