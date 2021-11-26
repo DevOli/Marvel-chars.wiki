@@ -13,5 +13,5 @@
 ### 3. Software architecture principles
 + [DRY](https://github.com/OliRivDev/Marvel-chars/wiki/DRY-—-Don’t-Repeat-Yourself)
 + [MVP](https://github.com/OliRivDev/Marvel-chars/wiki/Kanban)
-+ [Kanban](https://github.com/OliRivDev/Marvel-chars/wiki/Kanban)
++ [SOLID](https://github.com/OliRivDev/Marvel-chars/wiki/SOLID)
 + [KISS](https://github.com/OliRivDev/Marvel-chars/wiki/KISS-Software-Design-Principle)
