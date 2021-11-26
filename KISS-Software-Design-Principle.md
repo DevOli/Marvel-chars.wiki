@@ -3,7 +3,7 @@
 Code as simple and clear as possible. 
 Following this principle our system will improve its performance, be simpler to maintain and easier for the other members of our team to understand the logic behind our code. 
 
-To achieve this, we must: 
+## To achieve this, we must: 
 
 * Lines of code 
 
