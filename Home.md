@@ -1,13 +1,13 @@
 ### 1. Development methodologies
 + [Kanban](https://github.com/OliRivDev/Marvel-chars/wiki/Kanban)
 + [Scrumban](https://github.com/OliRivDev/Marvel-chars/wiki/Scrumban)
-+ [Kanban](https://github.com/OliRivDev/Marvel-chars/wiki/Kanban)
++ [Scrum](https://github.com/OliRivDev/Marvel-chars/wiki/Scrum)
 + [Lean](https://github.com/OliRivDev/Marvel-chars/wiki/Lean-Methodology)
 
 ### 2. Design patterns
 + [MVVM](https://github.com/OliRivDev/Marvel-chars/wiki/MVVM-(Model-View-View-Model))
 + [MVP](https://github.com/OliRivDev/Marvel-chars/wiki/Kanban)
-+ [Kanban](https://github.com/OliRivDev/Marvel-chars/wiki/Kanban)
++ [Vyper](https://github.com/OliRivDev/Marvel-chars/wiki/Vyper)
 + [Modular Architecture](https://github.com/OliRivDev/Marvel-chars/wiki/Modular-Architecture)
 
 ### 3. Software architecture principles
