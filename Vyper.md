@@ -24,19 +24,19 @@ The application's navigation logic. It does not seem to be a big layer, but if y
 # Vyper vs MVVM
 When compared to MVVM, Viper has a few main differences in responsibility distribution:
 
-•	It adds the router layer, which is in charge of the navigation flow and removes it from the View.
-•	Entities are simple data structures that move the access logic from the model to the interactor.
-•	The duties of the ViewModelController are shared by the interactor and the presenter.
+- It adds the router layer, which is in charge of the navigation flow and removes it from the View.
+- Entities are simple data structures that move the access logic from the model to the interactor.
+- The duties of the ViewModelController are shared by the interactor and the presenter.
 
 # Benefits and Disadvantages
 
 Benefits of Using the VIPER Framework
-•	The most adaptable architecture for large teams.
-•	Code is decoupled for reusability and testability.
-•	The number of merge conflicts is reduced.
-•	Makes the codebase appear to be the same.
-•	Creates user interfaces that are both simple and well-defined.
-•	Complicated tasks are made simpler.
+- The most adaptable architecture for large teams.
+- Code is decoupled for reusability and testability.
+- The number of merge conflicts is reduced.
+- Makes the codebase appear to be the same.
+- Creates user interfaces that are both simple and well-defined.
+- Complicated tasks are made simpler.
 
 Disadvantages of using VIPER framework
 •	Communication between components is rigid.
