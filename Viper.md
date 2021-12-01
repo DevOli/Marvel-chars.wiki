@@ -1,4 +1,4 @@
-# What is Vyper?
+# What is Viper?
 To better organize all the classes, structs and Enums, the Clean Architectures first showed up to save the functionalities inside smaller layers which communicate with each other by using delegations and completions, each one with a single responsibility, this way accomplishing the SOLID principles.
 The Clean concept was first presented in Uncle Bob's book, which is a new way grouping the code classes into separated layers. It presumes a scheme where each layer does not have any knowledge of how the other one’s work.
 
@@ -21,7 +21,7 @@ In other architectures, it shares some of the model layer's obligations. The int
 ## 5. Router 
 The application's navigation logic. It does not seem to be a big layer, but if you have to reuse the same iPhone views in an iPad app, the only difference is how the views are displayed. This protects your other layers, and the Router is in charge of the navigation flow in each case.
 
-# Vyper vs MVVM
+# Viper vs MVVM
 When compared to MVVM, Viper has a few main differences in responsibility distribution:
 
 - It adds the router layer, which is in charge of the navigation flow and removes it from the View.
@@ -44,8 +44,8 @@ Disadvantages of using VIPER framework
 - A few performance problems have been found by developers.
 
 
-# Vyper Flow
- ![Vyper](https://i.ibb.co/QFsMY8g/Vyper.png)
+# Viper Flow
+ ![Viper](https://i.ibb.co/QFsMY8g/Vyper.png)
 
-# Vyper Directory Structure
- ![VyperDir](https://i.ibb.co/QCmT53F/VyperDir.png)
+# Viper Directory Structure
+ ![ViperDir](https://i.ibb.co/QCmT53F/VyperDir.png)
