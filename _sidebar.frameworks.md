@@ -7,7 +7,7 @@
 ### 2. Design patterns
 + [MVVM](https://github.com/OliRivDev/Marvel-chars/wiki/MVVM-(Model-View-View-Model))
 + [MVP](https://github.com/OliRivDev/Marvel-chars/wiki/MVP-(Model-view-presenter))
-+ [VYPER](https://github.com/OliRivDev/Marvel-chars/wiki/Vyper)
++ [VIPER](https://github.com/OliRivDev/Marvel-chars/wiki/Vyper)
 + [Modular Architecture](https://github.com/OliRivDev/Marvel-chars/wiki/Modular-Architecture)
 
 ### 3. Software architecture principles
