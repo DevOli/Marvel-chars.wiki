@@ -39,9 +39,9 @@ Benefits of Using the VIPER Framework
 - Complicated tasks are made simpler.
 
 Disadvantages of using VIPER framework
-•	Communication between components is rigid.
-•	Third-party SDKs are not supported.
-•	A few performance problems have been found by developers.
+- Communication between components is rigid.
+- Third-party SDKs are not supported.
+- A few performance problems have been found by developers.
 
 
 # Vyper Flow
