@@ -1,5 +1,3 @@
-## [Prep] Create mock API for JSON data
-
 For implement the API, we use the platform “mockapi.io” to upload the JSON file example. 
 
 1) First we need to create an account on the platform, or login with GitHub or Gmail: 
