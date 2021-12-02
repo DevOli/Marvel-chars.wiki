@@ -15,3 +15,9 @@
 + [YAGNI](https://github.com/OliRivDev/Marvel-chars/wiki/YAGNI)
 + [SOLID](https://github.com/OliRivDev/Marvel-chars/wiki/SOLID)
 + [KISS](https://github.com/OliRivDev/Marvel-chars/wiki/KISS-Software-Design-Principle)
+
+### 4. How to
++ [Create-mock-API-for-JSON-data](https://github.com/OliRivDev/Marvel-chars/wiki/Create-mock-API-for-JSON-data)
++ [Obtain data from the Mock API](https://github.com/OliRivDev/Marvel-chars/wiki/Obtain-data-from-the-Mock-API)
++ [SOLID](https://github.com/OliRivDev/Marvel-chars/wiki/SOLID)
++ [KISS](https://github.com/OliRivDev/Marvel-chars/wiki/KISS-Software-Design-Principle)
