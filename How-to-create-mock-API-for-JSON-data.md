@@ -26,7 +26,7 @@ For implement the API, we use the platform “mockapi.io” to upload the JSON f
 
 7) At this point we’ve got the API ready to use and test with postman, using the url and the name of the resource (endpoint):
 
-URL: “https://619d463f131c600017088e71.mockapi.io/api/v1/characters”  
+URL: "https://619d463f131c600017088e71.mockapi.io/api/v1/characters"
 
 ![](https://i.ibb.co/FKHgH4S/7.png)
 
