@@ -19,3 +19,6 @@
 ### 4. How to
 + [Create mock API for JSON data](https://github.com/OliRivDev/Marvel-chars/wiki/How-to-create-mock-API-for-JSON-data)
 + [Obtain data from the Mock API](https://github.com/OliRivDev/Marvel-chars/wiki/Obtain-data-from-the-Mock-API)
+
+### 5. CI/CD
++ [Add SwiftLint to project](https://github.com/OliRivDev/Marvel-chars/wiki/SwiftLint)
